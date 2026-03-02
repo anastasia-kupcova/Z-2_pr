@@ -1,0 +1,14 @@
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\bin\Debug\Zadanue_2.exe.config
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\bin\Debug\Zadanue_2.exe
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\bin\Debug\Zadanue_2.pdb
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.csproj.AssemblyReference.cache
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.Properties.Resources.resources
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.csproj.GenerateResource.cache
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.csproj.CoreCompileInputs.cache
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.exe
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.pdb
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.FormMain.resources
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.FormTask3.resources
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.FormTask4.resources
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.FormTask5.resources
+C:\Users\idzuk\source\repos\Zadanue_2\Zadanue_2\obj\Debug\Zadanue_2.FormTask6.resources
